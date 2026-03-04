@@ -1,0 +1,5 @@
+{
+  "name": "Duckov Extraction",
+  "description": "A top-down 16-bit extraction shooter with stash management, procedural raids, and tactical looting.",
+  "requestFramePermissions": []
+}

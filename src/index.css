@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Press+Start+2P&display=swap');
+
+@theme {
+  --font-sans: "JetBrains Mono", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "Press Start 2P", cursive;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100;
+    image-rendering: pixelated;
+  }
+}
+
+.pixel-border {
+  box-shadow: 
+    0 -4px 0 0 #18181b,
+    0 4px 0 0 #18181b,
+    -4px 0 0 0 #18181b,
+    4px 0 0 0 #18181b;
+}
+
+.pixel-text {
+  font-family: var(--font-pixel);
+  line-height: 1.5;
+}
